@@ -89,12 +89,6 @@ Principais conclusões:
 - O teste qui-quadrado não indicou associação significativa entre nenhum atributo e a gravidade (p entre 0,05 e 0,93).
 - As posteriores do Bayes ficam próximas das prioris, ou seja, os atributos disponíveis quase não alteram a crença inicial.
 
-## Limitações
-
-- As distribuições uniformes e a independência entre as variáveis sugerem que o dataset pode ser sintético; confirmar a origem antes de generalizar conclusões.
-- Poucos preditores e hipótese de independência condicional do Naive Bayes.
-- Discretização de dano e sistemas afetados faz perder informação.
-
 ## Uso de IA generativa
 
 Este projeto contou com apoio do **Claude (Anthropic)** em código, depuração do Power BI. A declaração completa (o que foi feito, objetivo de aprendizado e dificuldades) está na seção 8 do relatório técnico em `docs/`.
