@@ -1,0 +1,145 @@
+Feature,Value,Class,Likelihood
+Attack_Type,Brute Force Attack,Low,0.0975
+Attack_Type,Cross-site Scripting (XSS),Low,0.0925
+Attack_Type,DDoS,Low,0.108
+Attack_Type,Malware,Low,0.103
+Attack_Type,Man-in-the-Middle,Low,0.092
+Attack_Type,Phishing,Low,0.1105
+Attack_Type,Privilege Escalation,Low,0.099
+Attack_Type,Ransomware,Low,0.0935
+Attack_Type,SQL Injection,Low,0.106
+Attack_Type,Zero-day Exploit,Low,0.098
+Attack_Type,Brute Force Attack,Medium,0.09504132231404959
+Attack_Type,Cross-site Scripting (XSS),Medium,0.10537190082644628
+Attack_Type,DDoS,Medium,0.11105371900826447
+Attack_Type,Malware,Medium,0.10537190082644628
+Attack_Type,Man-in-the-Middle,Medium,0.08264462809917356
+Attack_Type,Phishing,Medium,0.09504132231404959
+Attack_Type,Privilege Escalation,Medium,0.11053719008264463
+Attack_Type,Ransomware,Medium,0.08884297520661157
+Attack_Type,SQL Injection,Medium,0.10485537190082644
+Attack_Type,Zero-day Exploit,Medium,0.1012396694214876
+Attack_Type,Brute Force Attack,High,0.10301263362487852
+Attack_Type,Cross-site Scripting (XSS),High,0.09863945578231292
+Attack_Type,DDoS,High,0.09280855199222546
+Attack_Type,Malware,High,0.10204081632653061
+Attack_Type,Man-in-the-Middle,High,0.09815354713313897
+Attack_Type,Phishing,High,0.10349854227405247
+Attack_Type,Privilege Escalation,High,0.11321671525753159
+Attack_Type,Ransomware,High,0.09183673469387756
+Attack_Type,SQL Injection,High,0.09523809523809523
+Attack_Type,Zero-day Exploit,High,0.10155490767735666
+Attack_Type,Brute Force Attack,Critical,0.0967741935483871
+Attack_Type,Cross-site Scripting (XSS),Critical,0.10019550342130987
+Attack_Type,DDoS,Critical,0.09775171065493646
+Attack_Type,Malware,Critical,0.09726295210166178
+Attack_Type,Man-in-the-Middle,Critical,0.10117302052785923
+Attack_Type,Phishing,Critical,0.10801564027370479
+Attack_Type,Privilege Escalation,Critical,0.10215053763440861
+Attack_Type,Ransomware,Critical,0.09824046920821114
+Attack_Type,SQL Injection,Critical,0.09726295210166178
+Attack_Type,Zero-day Exploit,Critical,0.10117302052785923
+Target_Industry,Defense,Low,0.101
+Target_Industry,E-commerce,Low,0.108
+Target_Industry,Education,Low,0.0965
+Target_Industry,Energy,Low,0.1065
+Target_Industry,Finance,Low,0.0975
+Target_Industry,Government,Low,0.0925
+Target_Industry,Healthcare,Low,0.105
+Target_Industry,Retail,Low,0.1105
+Target_Industry,Technology,Low,0.093
+Target_Industry,Telecommunications,Low,0.0895
+Target_Industry,Defense,Medium,0.11828512396694214
+Target_Industry,E-commerce,Medium,0.11260330578512397
+Target_Industry,Education,Medium,0.09555785123966942
+Target_Industry,Energy,Medium,0.0981404958677686
+Target_Industry,Finance,Medium,0.09710743801652892
+Target_Industry,Government,Medium,0.09194214876033058
+Target_Industry,Healthcare,Medium,0.10330578512396695
+Target_Industry,Retail,Medium,0.07851239669421488
+Target_Industry,Technology,Medium,0.10072314049586777
+Target_Industry,Telecommunications,Medium,0.10382231404958678
+Target_Industry,Defense,High,0.09815354713313897
+Target_Industry,E-commerce,High,0.10058309037900874
+Target_Industry,Education,High,0.10592808551992225
+Target_Industry,Energy,High,0.10495626822157435
+Target_Industry,Finance,High,0.09426627793974733
+Target_Industry,Government,High,0.0913508260447036
+Target_Industry,Healthcare,High,0.10835762876579202
+Target_Industry,Retail,High,0.08357628765792031
+Target_Industry,Technology,High,0.10787172011661808
+Target_Industry,Telecommunications,High,0.10495626822157435
+Target_Industry,Defense,Critical,0.10654936461388075
+Target_Industry,E-commerce,Critical,0.09090909090909091
+Target_Industry,Education,Critical,0.10850439882697947
+Target_Industry,Energy,Critical,0.10606060606060606
+Target_Industry,Finance,Critical,0.10410557184750734
+Target_Industry,Government,Critical,0.09481915933528837
+Target_Industry,Healthcare,Critical,0.10263929618768329
+Target_Industry,Retail,Critical,0.08504398826979472
+Target_Industry,Technology,Critical,0.10263929618768329
+Target_Industry,Telecommunications,Critical,0.09872922776148582
+Location,Brazil,Low,0.101
+Location,China,Low,0.113
+Location,France,Low,0.0975
+Location,Germany,Low,0.0945
+Location,India,Low,0.105
+Location,Japan,Low,0.1045
+Location,Russia,Low,0.102
+Location,South Korea,Low,0.106
+Location,UK,Low,0.0925
+Location,USA,Low,0.084
+Location,Brazil,Medium,0.07902892561983471
+Location,China,Medium,0.0996900826446281
+Location,France,Medium,0.10692148760330579
+Location,Germany,Medium,0.09504132231404959
+Location,India,Medium,0.10950413223140495
+Location,Japan,Medium,0.0981404958677686
+Location,Russia,Medium,0.10795454545454546
+Location,South Korea,Medium,0.10175619834710743
+Location,UK,Medium,0.10227272727272728
+Location,USA,Medium,0.0996900826446281
+Location,Brazil,High,0.09815354713313897
+Location,China,High,0.10349854227405247
+Location,France,High,0.09863945578231292
+Location,Germany,High,0.09426627793974733
+Location,India,High,0.1098153547133139
+Location,Japan,High,0.08892128279883382
+Location,Russia,High,0.10252672497570457
+Location,South Korea,High,0.1010689990281827
+Location,UK,High,0.10398445092322643
+Location,USA,High,0.09912536443148688
+Location,Brazil,Critical,0.08797653958944282
+Location,China,Critical,0.10361681329423265
+Location,France,Critical,0.10019550342130987
+Location,Germany,Critical,0.10263929618768329
+Location,India,Critical,0.10654936461388075
+Location,Japan,Critical,0.10361681329423265
+Location,Russia,Critical,0.10410557184750734
+Location,South Korea,Critical,0.0913978494623656
+Location,UK,Critical,0.09824046920821114
+Location,USA,Critical,0.10166177908113393
+Impact_Category,Alto,Low,0.4239839438033116
+Impact_Category,Extremo,Low,0.30607124937280483
+Impact_Category,Moderado,Low,0.2699448068238836
+Impact_Category,Alto,Medium,0.40072576464489373
+Impact_Category,Extremo,Medium,0.3001555209953344
+Impact_Category,Moderado,Medium,0.2991187143597719
+Impact_Category,Alto,High,0.39736713798147244
+Impact_Category,Extremo,High,0.2983910287664554
+Impact_Category,Moderado,High,0.30424183325207216
+Impact_Category,Alto,Critical,0.4011770475723394
+Impact_Category,Extremo,Critical,0.30259931338891616
+Impact_Category,Moderado,Critical,0.2962236390387445
+Systems_Level,Muitos,Low,0.3371801304565981
+Systems_Level,Médios,Low,0.33015554440541894
+Systems_Level,Poucos,Low,0.33266432513798294
+Systems_Level,Muitos,Medium,0.3379989631933644
+Systems_Level,Médios,Medium,0.3333333333333333
+Systems_Level,Poucos,Medium,0.3286677034733022
+Systems_Level,Muitos,High,0.32081911262798635
+Systems_Level,Médios,High,0.34275962944904925
+Systems_Level,Poucos,High,0.3364212579229644
+Systems_Level,Muitos,Critical,0.3369298675821481
+Systems_Level,Médios,Critical,0.3349681216282491
+Systems_Level,Poucos,Critical,0.32810201078960277
